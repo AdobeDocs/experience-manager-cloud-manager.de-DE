@@ -7,16 +7,16 @@ user-guide-description: Erfahren Sie, wie Sie Cloud Manager nutzen können, um A
 feature-set: Experience Manager Cloud Manager, Experience Manager
 feature: Cloud Manager
 role: Admin
-source-git-commit: 772379fc5c641fcde07165a2beb2d49e964b481d
+source-git-commit: 926226d135d82a2176aba41410ead98d0f3b5ec4
 workflow-type: tm+mt
-source-wordcount: '342'
+source-wordcount: '343'
 ht-degree: 85%
 ---
 
 # Dokumentation zu Cloud Manager {#content}
 
 + [Cloud Manager für AMS](/help/introduction.md)
-+ [Experience Hub](https://experienceleague.adobe.com/de/docs/experience-manager-65/content/experience-hub/experience-hub)
++ [Experience Hub](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/experience-hub/experience-hub)
 + Überblick {#overview}
   + [Wichtige Konzepte](/help/overview/key-concepts.md)
   + [User Journey](/help/overview/user-journey.md)
@@ -51,7 +51,7 @@ ht-degree: 85%
   + [Testen der Code-Qualität](/help/using/code-quality-testing.md)
   + [Verwalten von Umgebungen](/help/using/managing-environments.md)
   + [Überwachen von Umgebungen](/help/using/monitoring-environments.md)
-  + {hide-from-toc}[Service Pack-Updates für Entwicklungsumgebungen (private Beta-Version)](/help/using/service-packs-environments.md)
+  + {hide-from-toc}[Service Pack-Aktualisierungen für Entwicklungsumgebungen (private Beta-Version)](/help/using/service-packs-environments.md)
   + [Cloud Manager-API](https://developer.adobe.com/experience-cloud/cloud-manager/reference/api)
   + [CLOUD MANAGER CLI](https://github.com/adobe/aio-cli-plugin-cloudmanager/blob/main/README.md)
   + [Benachrichtigungen](/help/using/notifications.md)
@@ -76,6 +76,7 @@ ht-degree: 85%
 + Versionshinweise {#release-notes}
   + [Aktuell](/help/release-notes/current.md)
   + 2026 {#rn-2026}
+    + [2026.11.0](/help/release-notes/2026/2026-11-0.md)
     + [2026.10.0](/help/release-notes/2026/2026-10-0.md)
     + [2026.9.0](/help/release-notes/2026/2026-9-0.md)
     + [2026.8.0](/help/release-notes/2026/2026-8-0.md)
