@@ -1,6 +1,6 @@
 ---
-title: Versionshinweise für Cloud Manager 2026.11.0
-description: Erfahren Sie mehr über die Version Cloud Manager 2026.11.0 in Adobe Managed Services.
+title: Versionshinweise für Cloud Manager 2026.12.0
+description: Erfahren Sie mehr über die Version Cloud Manager 2026.12.0 in Adobe Managed Services.
 feature: Release Information
 exl-id: cc1dc94b-129d-4de7-8e57-8fc5dcba7d9f
 TQID: 'https://experienceleague.adobe.com/4zfTpSYuFwrJZ-oeL1SObT14v2Rd--Z1hKn5JllHAro'
@@ -21,40 +21,35 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: b48085c8209c0802f6f2d321865bd1a1ee786139
+source-git-commit: f8852a4adcf4193b69455834e9bcc8ffb518993a
 workflow-type: tm+mt
-source-wordcount: '324'
-ht-degree: 10%
+source-wordcount: '299'
+ht-degree: 11%
 ---
 
-# Versionshinweise für Cloud Manager 2026.11.0 in Adobe Managed Services {#release-notes}
+# Versionshinweise für Cloud Manager 2026.12.0 in Adobe Managed Services {#release-notes}
 
 <!-- add "hold: true" to metadata above to be able to commit/merge to Main WITHOUT Publishig -->
 
 <!-- RELEASE WIKI  https://wiki.corp.adobe.com/display/DMSArchitecture/Cloud+Manager+2025.04.0+Release -->
 
-Erfahren Sie mehr über die Version [!UICONTROL Cloud Manager] 2026.11.0 in Adobe Managed Services.
+Erfahren Sie mehr über die Version [!UICONTROL Cloud Manager] 2026.12.0 in Adobe Managed Services.
 
 Hier finden Sie die [aktuellen Versionshinweise für Adobe Experience Manager as a Cloud Service](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/release-notes/home).
 
 ## Veröffentlichungsdaten {#release-date}
 
-Das Veröffentlichungsdatum für [!UICONTROL Cloud Manager] 2026.11.0 ist Donnerstag, der 5. November 2026.
+Das Veröffentlichungsdatum für [!UICONTROL Cloud Manager] 2026.12.0 ist Donnerstag, der 3. Dezember 2026.
 <!-- There are no significant new features or bug fixes in the May Cloud Manager release. -->
 
-Die nächste geplante Version ist Donnerstag, der 3. Dezember 2026.
+Die nächste geplante Version ist Donnerstag, der 21. Januar 2027.
 
 <!-- SAVE FOR FUTURE POSSIBLE USE There are no significant new features or bug fixes in the May Cloud Manager release. -->
 
 ## Neue Funktionen {#new-features}
 
-### Web-Stufen-Pipelines für AEM Managed Services {#web-tier-pipelines}
+In der Cloud Manager-Version dieses Monats gibt es keine neuen Funktionen.
 
-Cloud Manager unterstützt jetzt dedizierte Web-Stufen-Pipelines für AMS-Programme, sodass Teams Dispatcher- und Web-Stufen-Konfigurationen unabhängig von Full-Stack-Bereitstellungen bereitstellen können. Dies ermöglicht eine schnellere Iteration bei Änderungen der Web-Stufe und reduziert gleichzeitig unnötige vollständige Pipeline-Ausführungen.
-
-Wenn eine Web-Stufen-Pipeline konfiguriert ist, überspringen Full-Stack-Pipelines automatisch die Web-Stufen-Bereitstellung für diese Umgebung, um Bereitstellungskonflikte zu vermeiden. Durch Entfernen der Web-Stufen-Pipeline wird das standardmäßige Bereitstellungsverhalten automatisch wiederhergestellt. <!-- CMGR-27553 -->
-
-Siehe [Web-Stufen-Konfigurations-Pipelines](/help/overview/ci-cd-pipelines.md#web-tier-config-pipelines).
 
 ## Beta-Programme {#beta-program}
 
@@ -72,14 +67,14 @@ The following beta program opportunity is currently available:
 
 ## Fehlerbehebungen {#bug-fixes}
 
-
-* Die Überprüfung der Code-Qualität schlägt bei großen Projekten fehl. Die Überprüfung der Code-Qualität (SonarQube) generiert Multi-Gigabyte-Debug-Protokolle und wird beim Überprüfen bestimmter gebündelter Bibliotheken abgebrochen, wodurch der Build fehlschlägt. Die Überprüfung wurde korrigiert, sodass sie bei den betroffenen Projekten normal abgeschlossen wird. (CMGR-80025)
-
-* Beim CSV-Export der Sites-Nutzung wurden die Monatskennzeichnungen um einen Monat verschoben. Auf der Seite Lizenz > Sites-Nutzungsdetails zeigt der CSV-Export Monatsbezeichnungen, die für Benutzer in Zeitzonen hinter UTC einen Monat früher verschoben wurden. Der Export zeigt nun die richtigen Monatsbezeichnungen unabhängig von der Zeitzone des Benutzers an. (CMGR-80903)
-
-* Durch die Wiederverwendung eines Zugriffstoken-Namens wird das vorhandene Token nicht mehr überschrieben. Durch die Wiederverwendung eines vorhandenen Zugriffstoken-Namens innerhalb eines Programms wird das freigegebene Token überschrieben und es werden doppelte Zugriffsgeheimnisse erstellt. Cloud Manager verarbeitet jetzt die korrekte Wiederverwendung von Token-Namen, um versehentliches Überschreiben und Duplikate zu verhindern. (CMGR-81236)
+* Beim Anhalten einer geplanten Produktionsbereitstellung wurde ein Fehler zurückgegeben. Der Abbruch einer Produktionsbereitstellung beim Schritt „Zeitplan“ schlug mit einem HTTP-Fehler 500 fehl, da der Befehl „Abbrechen“ intern falsch interpretiert wurde. Das Anhalten einer geplanten Produktionsbereitstellung funktioniert jetzt ordnungsgemäß. (CMGR-82228)
+* Details zur Pipeline-Ausführung wurden nicht über die erste Ergebnisseite hinaus geöffnet. Das Öffnen der Ausführungsdetails für eine Pipeline, die sich nicht auf der aktuellen Seite befand, wurde falsch umgeleitet und konnte nicht geladen werden. Die ausgewählte Pipeline wird jetzt geladen und Ausführungsdetails werden zuverlässig geöffnet, unabhängig davon, über wie viele Pipelines ein Programm verfügt. (CMGR-82574)
+* Git-Push-Benachrichtigungen mit mehr als 1 MB sind über den Git-Proxy fehlgeschlagen. Ein Git-Push, dessen Paket etwa 1 MB überschreitet, ist fehlgeschlagen, weil ein HTTP-Header vorgelagert falsch weitergeleitet wurde. Große Push-Vorgänge werden jetzt erfolgreich über den Cloud Manager-Git-Proxy abgeschlossen. (CMGR-82704)
+* Beim Erstellen oder Umbenennen von Token wurden keine Fehler beim Namen des Zugriffstokens angezeigt. Beim Erstellen oder Umbenennen eines Repository-Zugriffstokens wurden in der Benutzeroberfläche keine Fehler wie ein bereits verwendeter Name oder ein reservierter Name angezeigt, sodass Benutzende ohne Feedback blieben. Diese Validierungsmeldungen werden jetzt korrekt angezeigt. (CMGR-81582)
 
 
-<!--
-Known Issues {#known-issues}
--->
+<!-- There are no significant bug fixes in the December 2027 Cloud Manager release. -->
+
+<!-- ## Known issues {#known-issues} -->
+
+
