@@ -24,7 +24,7 @@ Erfahren Sie mehr über Ihre Adobe ID und darüber, wie Sie mit ihr auf Experie
 
 Im Rahmen des Onboarding-Prozesses erstellt Adobe eine Organisationskennung für Ihr Unternehmen im Adobe Identity Management System (IMS). In IMS können alle Ihre Benutzenden sowie deren Berechtigungen verwaltet werden. Jeder Benutzer, der Mitglied dieser Organisation sein muss und Zugriff auf einen der [!UICONTROL Experience Cloud]-Services erhält, muss über eine Adobe ID verfügen.
 
-Informationen zu einer Adobe ID finden Sie unter [Verwalten von Adobe-Identitätstypen](https://helpx.adobe.com/business/enterprise/set-up-your-organization/identity.html). Dort finden Sie ausführliche Anweisungen, wie Sie eine Adobe ID mit einem der verfügbaren Identitätstypen erhalten.
+Informationen zu einer Adobe ID finden Sie unter [Verwalten von Adobe-Identitätstypen](https://helpx.adobe.com/de/business/enterprise/set-up-your-organization/identity.html). Dort finden Sie ausführliche Anweisungen, wie Sie eine Adobe ID mit einem der verfügbaren Identitätstypen erhalten.
 
 ### Benutzende und Rollen {#users-and-roles}
 
