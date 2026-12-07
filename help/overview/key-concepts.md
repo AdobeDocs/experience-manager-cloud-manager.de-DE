@@ -16,18 +16,16 @@ role_v2:
     internal-label: Admin
 source-git-commit: 628eceafe63153d64151937df85937135bdc8e7b
 workflow-type: tm+mt
-source-wordcount: 421
+source-wordcount: '421'
 ht-degree: 60%
-
 ---
-
 # Wichtige Konzepte {#key-concepts}
 
 Cloud Manager umfasst viele Konzepte und Begriffe. Dieser Artikel fasst einige der wichtigsten Konzepte für Sie zusammen, wenn Sie mit der Arbeit mit Cloud Manager beginnen.
 
 ## Programm {#application}
 
-Eine Anwendung ist eine Reihe von Anpassungen und Konfigurationen, die von Kundinnen und Kunden erstellt werden, um die zugrundeliegende [Lösung](#solution) (z. B. AEM Sites oder AEM Assets) an ihre spezifischen Anwendungsfälle und individuellen Bedürfnisse anzupassen. Ein Programm ist eine logische Einheit, die aus mehreren [Artefakten“ &#x200B;](#artifact).
+Eine Anwendung ist eine Reihe von Anpassungen und Konfigurationen, die von Kundinnen und Kunden erstellt werden, um die zugrundeliegende [Lösung](#solution) (z. B. AEM Sites oder AEM Assets) an ihre spezifischen Anwendungsfälle und individuellen Bedürfnisse anzupassen. Eine Anwendung ist eine logische Einheit, die aus mehreren [Artefakten](#artifact) besteht.
 
 Eine Beispielanwendung ist die fiktive [WKND-Lifestyle-Anwendung](https://experienceleague.adobe.com/de/docs/experience-manager-learn/getting-started-wknd-tutorial-develop/overview).
 
@@ -41,7 +39,7 @@ Ein Artefakt-Repository ist ein Speicherort, an dem kundenspezifische [Artefakte
 
 ## Umgebung {#environment}
 
-Eine Umgebung ist ein einzelnes Cluster virtueller Maschinen innerhalb eines [Programms](#program). Bei AEM besteht diese Umgeung aus einer Autoreninstanz (optional mit einer zusätzlichen Cold-Standby-Autoreninstanz), möglicherweise Veröffentlichungsinstanzen, einer oder mehreren Dispatcher-Instanzen sowie einem Load-Balancer.
+Eine Umgebung ist ein einzelnes Cluster virtueller Maschinen innerhalb eines [Programms](#program). Bei AEM besteht diese Umgebung aus einer Autoreninstanz (optional mit einer zusätzlichen Cold-Standby-Autoreninstanz), null oder mehr Veröffentlichungsinstanzen, einer oder mehreren Dispatcher-Instanzen sowie einem Load-Balancer.
 
 ## Git-Repository {#git-repository}
 
